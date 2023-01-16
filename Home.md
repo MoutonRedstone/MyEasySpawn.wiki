@@ -2,14 +2,14 @@
 
 ## Commands :
 - /spawn
-    This commands teleport the player to the world's spawn
-    Requires myesasyspawn.spawn
+    * This commands teleport the player to the world's spawn
+    * Requires myesasyspawn.spawn
 - /mes setcooldown <delay in seconds>
-    Changes the cooldown for the spawn command
-    Requires myeasyspawn.configure
+    * Changes the cooldown for the spawn command
+    * Requires myeasyspawn.configure
 - /mes config
-    Opens a visual interface to modify the plugin's config
-    Requires myeasyspawn.configure
+    * Opens a visual interface to modify the plugin's config
+    * Requires myeasyspawn.configure
 
 ## Permissions :
 - myeasyspawn.spawn
