@@ -13,8 +13,8 @@
 
 ## Permissions :
 - myeasyspawn.spawn
-    allows to use the /spawn command, this permission is granted by default
+    * allows to use the /spawn command, this permission is granted by default
 - myeasyspawn.configure
-    allows to edit the configuration
+    * allows to edit the configuration
 - myeasyspawn.*
-    grants all the permission
+    * grants all the permission
