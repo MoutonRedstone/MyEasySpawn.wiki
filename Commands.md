@@ -4,9 +4,9 @@ Every time you teleport, the person teleporting receives a message in their chat
 List of the plugin's commands
  
 
-/spawn                                        - Teleports you to spawn
-/mes_setcooldown <seconds>   - Sets the /spawn command's cooldown
-/mes_config                           - Opens a interactive GUI to edit the plugin's config
+* /spawn                                        - Teleports you to spawn
+* /mes_setcooldown <seconds>   - Sets the /spawn command's cooldown
+* /mes_config                           - Opens a interactive GUI to edit the plugin's config
 
 
 Home Extension :
